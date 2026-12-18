@@ -1,0 +1,17 @@
+{
+  "name": "prj-one-on-one-coaching-cadence",
+  "displayName": "Running High-Trust 1:1 Meetings Focused on Growth and Blockers (Tổ chức họp 1:1 tin cậy cao tập trung vào phát triển và gỡ vướng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-one-on-one-coaching-cadence",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Running High-Trust 1:1 Meetings Focused on Growth and Blockers | Tổ chức họp 1:1 tin cậy cao tập trung vào phát triển và gỡ vướng - Cấu trúc các buổi họp 1:1 định kỳ giữa quản lý",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-one-on-one-coaching-cadence (Tổ chức họp 1:1 tin cậy cao tập trung vào phát triển và gỡ vướng) to my current task",
+    "Validate inputs and checklist for prj-one-on-one-coaching-cadence"
+  ]
+}
